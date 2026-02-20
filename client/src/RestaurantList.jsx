@@ -14,6 +14,7 @@ const RestaurantList = () => {
         setRestaurants(response.data);
         setLoading(false);
       } catch (err) {
+        console.error('Error fetching restaurants:', err);
         setError('Error fetching restaurants');
         setLoading(false);
       }
